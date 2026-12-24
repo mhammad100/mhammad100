@@ -99,7 +99,7 @@ Full case studies with system diagrams are on my **[portfolio](https://hammad-ma
 
 ### 💼 Experience
 
-- **AI Engineer / Senior Full-Stack Engineer**, RS Pay · Apr 2026 – Present<br />
+- **AI Engineer / Senior Full-Stack Engineer**, RS Pay · Apr 2026 – Nov - 2026 <br />
   Building Master AEO with LangChain agents and automated pipelines; cut LLM API costs by 30% by routing between OpenAI and Gemini.
 - **Senior Full-Stack Engineer**, Applet Solutions · 2022 – 2026 · Remote<br />
   Led backend and database architecture for payment, ISP and hospitality platforms, led a team of 5 developers, and ran AWS/Linux, Nginx, PM2, CI/CD and SSL at 99.9% uptime.
